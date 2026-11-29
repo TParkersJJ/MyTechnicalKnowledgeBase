@@ -37,6 +37,7 @@ Spring 和 SpringBoot 的主要区别在于配置和启动的复杂性：
 - [[SpringBoot 配置管理]] - SpringBoot 的配置文件管理和加载优先级
 - [[SpringBoot 嵌入式服务器]] - SpringBoot 内置的 Web 服务器
 - [[SpringBoot 测试]] - SpringBoot 提供的测试工具和注解
+- [[JavaBean 与 SpringBoot Bean 的区别]] - JavaBean 规范与 Spring Bean 的差异
 
 ## 来源
 

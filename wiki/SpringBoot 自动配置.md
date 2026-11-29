@@ -123,3 +123,4 @@ SpringBoot 提供了一系列条件注解来控制自动配置的加载：
 - [[SpringBoot]] - SpringBoot 框架概述
 - [[SpringBoot 常用注解]] - SpringBoot 使用的各种注解
 - [[SpringBoot 配置管理]] - 配置相关的管理内容
+- [[JavaBean 与 SpringBoot Bean 的区别]] - Bean 的注册方式与容器管理差异

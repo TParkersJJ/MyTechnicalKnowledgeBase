@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "a8be53b0f6d795ec",
+        "id": "0ff37c198cb2e3cc",
         "type": "tabs",
         "children": [
           {
-            "id": "6d8d97522c7d410b",
+            "id": "53015badcd6a0330",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "关系图谱"
+              "type": "markdown",
+              "state": {
+                "file": "wiki/SpringBoot 配置管理.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "SpringBoot 配置管理"
             }
           }
         ]
@@ -37,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "文件列表"
@@ -176,17 +182,26 @@
       "bases:新建数据库": false
     }
   },
-  "active": "6d8d97522c7d410b",
+  "active": "53015badcd6a0330",
   "lastOpenFiles": [
-    "raw/SpringBoot详解.md",
-    "wiki/SpringBoot.md",
-    "未命名.base",
+    "wiki/SpringBoot 常用注解.md",
+    "Pasted image 20261129165723.png",
+    "wiki/SpringBoot 测试.md",
+    "wiki/JavaBean 与 SpringBoot Bean 的区别.md",
+    "Pasted image 20261129155446.png",
+    "Pasted image 20261129155411.png",
     "wiki/SpringBoot 自动配置.md",
     "wiki/SpringBoot 嵌入式服务器.md",
-    "wiki/SpringBoot 测试.md",
-    "wiki/INDEX.md",
     "wiki/SpringBoot 配置管理.md",
-    "wiki/SpringBoot 常用注解.md",
+    "wiki/SpringBoot.md",
+    "raw/SpringBoot详解.md",
+    "Users/tony/WorkBuddy/2026-11-28-23-35-34/Java-Learning.md",
+    "Users/tony/WorkBuddy/2026-11-28-23-35-34",
+    "Users/tony/WorkBuddy",
+    "Users/tony",
+    "Users",
+    "wiki/INDEX.md",
+    "未命名.base",
     "Clippings/Karpathy's LLM Knowledge Base Build an AI Second Brain.md",
     "CLAUDE.md",
     "欢迎.md",
